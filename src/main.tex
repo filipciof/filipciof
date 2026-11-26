@@ -1,0 +1,134 @@
+\documentclass[10pt, a4paper]{article}
+\usepackage[a4paper, top=1.2cm, bottom=1.2cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, polish, bidi=default, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{polish}
+\babelfont{rm}{Noto Sans}
+
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\definecolor{primary}{RGB}{30, 41, 59}
+\definecolor{accent}{RGB}{14, 116, 144}
+\definecolor{textdark}{RGB}{51, 65, 85}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accent,
+    urlcolor=accent,
+    pdfauthor={Filip Fajfer},
+    pdftitle={Filip Fajfer - CV}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\makeatletter
+\renewcommand{\section}[1]{%
+  \vspace{10pt}%
+  {\color{primary}\large\bfseries #1}%
+  \vspace{2pt}{\color{primary}\hrule height 0.8pt}\vspace{6pt}%
+}
+\makeatother
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge \bfseries \color{primary} Filip Fajfer} \\[4pt]
+    {\large \color{accent} Software Developer | Student II stopnia (Sztuczna Inteligencja i Uczenie Maszynowe)} \\[6pt]
+    {\small \color{textdark}
+    Łódź, Polska \ \textbullet\ 
+    \href{mailto:filipfajfer5@gmail.com}{filipfajfer5@gmail.com} \ \textbullet\ 
+    +48 791 176 863 \ \textbullet\ 
+    \href{https://github.com/filipciof}{github.com/filipciof} \ \textbullet\ 
+    \href{https://linkedin.com/in/filipciof}{linkedin.com/in/filipciof}
+    }
+\end{center}
+
+\vspace{-4pt}
+
+% Summary
+\section{Podsumowanie zawodowe}
+Software Developer i absolwent inżynierskich studiów Computer Science na Politechnice Łódzkiej, obecnie kontynuujący naukę na II stopniu z zakresu Sztucznej Inteligencji i Uczenia Maszynowego. Zorientowany na dobrą architekturę oprogramowania, czysty kod oraz optymalizację rozwiązań IT. Posiadam doświadczenie w tworzeniu aplikacji webowych (\textbf{React, Python, SQL}) oraz rozwijam kompetencje w obszarze \textbf{AI/ML}. Szukam wyzwań jako \textbf{Stażysta / Junior} na stanowiskach Python/AI Developer, Frontend Developer (React) lub w obszarze IT Support / Helpdesk.
+
+% Education
+\section{Wykształcenie}
+
+\textbf{Magister Sztucznej Inteligencji i Uczenia Maszynowego} \hfill \textbf{Mrz 2026 -- Obecnie} \\
+Politechnika Łódzka \hfill Łódź, Polska
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item Główne obszary: Deep Learning, Computer Vision, przetwarzanie danych, zaawansowane algorytmy.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{Inżynier Computer Science} \hfill \textbf{Paź 2022 -- Lut 2026} \\
+Politechnika Łódzka \hfill Łódź, Polska
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item \textbf{Praca dyplomowa:} Projekt i wdrożenie aplikacji internetowej do zarządzania dokumentami i danymi uczestników wymiany międzynarodowej.
+    \item Technologie: React, Python (Django/DRF), PostgreSQL.
+\end{itemize}
+
+% Technical Skills
+\section{Umiejętności techniczne}
+
+\begin{description}[font=\bfseries, leftmargin=0pt, labelindent=0pt, itemsep=3pt, topsep=2pt]
+    \item[Języki programowania:] Python, TypeScript, JavaScript, SQL, C/C++, HTML5, CSS3, Bash, LaTeX
+    \item[AI i Data Science:] PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, Jupyter Notebooks
+    \item[Web i Bazy Danych:] React, REST APIs, FastAPI, Flask, Django, Django REST Framework, PostgreSQL, projektowanie relacyjnych baz danych
+    \item[Narzędzia i Systemy:] Linux/Unix, Git, GitHub Actions (CI/CD), Docker, diagnostyka systemowa
+    \item[Języki:] Polski (Ojczysty), Angielski (C1)
+\end{description}
+
+% Projects
+\section{Projekty}
+
+\textbf{International Exchange Participant Database System} \textit{(Praca Inżynierska)} \hfill \href{https://github.com/filipciof/International-Exchange-Participant-Database-System}{[GitHub]}
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item Stworzenie aplikacji full-stack do zarządzania przepływem danych studentów z wymiany.
+    \item Implementacja bezpiecznej autoryzacji opartej o role i intuicyjnego interfejsu dla administracji.
+    \item Stack: React, Python, PostgreSQL, REST API.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{Osobisty blog techniczny} \hfill \href{https://filipciof.github.io/blog}{[Blog]}
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item Tworzenie opracowań z zakresu AI/ML oraz zastosowań matematyki w IT.
+    \item Konfiguracja automatycznego budowania i publikacji (CI/CD) przy użyciu GitHub Actions.
+\end{itemize}
+
+\textbf{Semantyczna segmentacja fasad budynków (Machine Learning)} \textit{(Projekt Akademicki)} \hfill \href{https://github.com/FilipFajfer}{[GitHub]}
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item Ekstrakcja cech wizualnych z wykorzystaniem klasycznej analizy obrazu oraz trenowanie modeli klasyfikacyjnych ML.
+    \item Opracowanie potoku (pipeline) preprocessingu danych i ekstrakcji cech oraz wdrożenie interaktywnego demo (Streamlit).
+    \item Stack: Python, OpenCV, Scikit-learn, Scikit-image, Streamlit.
+\end{itemize}
+
+% \textbf{Pipeline Klasyfikacji Obrazów (Machine Learning)} \textit{(Projekt Akademicki)} \hfill \href{https://github.com/FilipFajfer}{[GitHub]}
+% \begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+%     \item Zaprojektowanie i wytrenowanie konwolucyjnej sieci neuronowej (CNN) w środowisku PyTorch.
+%     \item Zbudowanie skryptów do preprocessingu danych i wdrożenie interaktywnego demo (Streamlit).
+%     \item Stack: Python, PyTorch, Scikit-learn, Streamlit.
+% \end{itemize}
+
+\vspace{4pt}
+
+% Soft Skills & Interests
+\section{Zainteresowania i Dodatkowe Umiejętności}
+\begin{itemize}[leftmargin=1.5em, noitemsep, topsep=2pt]
+    \item \textbf{Umiejętności miękkie:} Analityczne rozwiązywanie problemów, myślenie algorytmiczne, praca w zespole.
+    \item \textbf{Zainteresowania:} Matematyka, szachy, książki fantasy
+\end{itemize}
+
+% RODO Clause
+\vspace{\fill}
+\begin{center}
+    \tiny \color{gray}
+    Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. U. z 2018, poz. 1000) oraz zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)).
+\end{center}
+
+\end{document}

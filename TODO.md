@@ -1,0 +1,2 @@
+- Dokończ IEPDS, skontaktuj się z profesorem i zamieść gdzieś testowalny projekt na jakimś darmowym deploymencie.
+- Rozpocznij projekt na Analizę Obrazów Cyfrowych.
